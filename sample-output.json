@@ -1,0 +1,58 @@
+{
+  "title": "Martin Werner Stocker",
+  "categoryName": "dental_clinic",
+  "categories": [
+    "dental_clinic"
+  ],
+  "address": "1721 W 35th St, Austin, TX 78703-1320",
+  "street": "1721 W 35th St",
+  "city": "Austin",
+  "postalCode": "78703-1320",
+  "state": "TX",
+  "countryCode": "US",
+  "location": {
+    "lat": 30.307905,
+    "lng": -97.752892
+  },
+  "distanceMeters": 684,
+  "phone": "+15124761922",
+  "phones": [
+    "+15124761922"
+  ],
+  "phoneValidation": [
+    {
+      "e164": "+15124761922",
+      "valid": true,
+      "reason": null
+    }
+  ],
+  "website": "https://martinstockerdds.com",
+  "emails": [
+    "contact@example.com"
+  ],
+  "emailDetails": [
+    {
+      "email": "contact@example.com",
+      "grade": "B",
+      "mx": "ok",
+      "onBusinessDomain": false,
+      "freemail": true,
+      "source": "overture"
+    }
+  ],
+  "facebooks": [
+    "https://www.facebook.com/134963613219025"
+  ],
+  "instagrams": [],
+  "linkedIns": [],
+  "twitters": [],
+  "youtubes": [],
+  "tiktoks": [],
+  "otherSocials": [],
+  "openingHours": null,
+  "openingHoursSource": null,
+  "websiteRating": null,
+  "services": [],
+  "priceRange": null,
+  "schemaOrgTypes": []
+}

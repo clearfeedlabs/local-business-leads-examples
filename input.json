@@ -1,0 +1,24 @@
+{
+  "categories": [
+    "dentist"
+  ],
+  "locations": [
+    "Austin, TX"
+  ],
+  "maxLeadsPerSearch": 25,
+  "addEmails": true,
+  "addSocials": true,
+  "addLicenseCheck": false,
+  "addSiteDetails": false,
+  "contactEnrichment": "missing",
+  "maxPagesPerSite": 3,
+  "includeOsm": false,
+  "minConfidence": 0.7,
+  "onlyWithContacts": false,
+  "closedHandling": "drop",
+  "minLeadScore": 0,
+  "includeAlternateCategories": false,
+  "includeClosed": false,
+  "includePersonalEmails": false,
+  "skipPreviouslySeen": false
+}
