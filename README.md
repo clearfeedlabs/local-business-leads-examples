@@ -36,6 +36,12 @@ See `sample-output.json` for one trimmed record.
 ## Pricing
 Pay per result: **$2.00 per 1,000 leads**, with no subscription. The [Store page](https://apify.com/clearfeedlabs/local-business-leads) always shows current prices and every optional add-on event.
 
+## Related Clearfeed Labs Actors
+- [Company Contact Scraper: Domain to Email, Phone & Socials](https://apify.com/clearfeedlabs/company-contact-enrichment): emails, phones and socials for a list of domains
+- [Storm & Hail Damage Leads: NOAA Hail Reports by ZIP Code](https://apify.com/clearfeedlabs/storm-roofing-feed): ZIP codes hit by hail, wind and tornado warnings
+- [311 Complaints by District: Pain-Point & Spike Tracker](https://apify.com/clearfeedlabs/district-pain-point-tracker): 311 complaint spikes by council district
+- [All Clearfeed Labs Actors](https://apify.com/clearfeedlabs)
+
 ## FAQ
 **Is this data official?** Yes. It comes from the public source named above, and each record links back to it.
 **Do I need a login or proxy?** No. It uses documented public endpoints only.
