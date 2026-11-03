@@ -1,8 +1,11 @@
-# Local Business Leads: examples
+# Local Business Leads Finder: Emails & Phones, No Google: examples
 
-Local business leads from open map data, with optional emails, socials and license checks.
+Local business leads from open data (Overture Maps, OpenStreetMap): validated phones, graded emails, socials, hours, city-license and open/closed checks. No Google scraping.
 
-This repo shows how to call the [Local Business Leads](https://apify.com/clearfeedlabs/local-business-leads) Apify Actor from JavaScript or Python and what the output looks like.
+This repo shows how to call the [Local Business Leads](https://apify.com/clearfeedlabs/local-business-leads) Apify Actor from JavaScript or Python, and what the output looks like.
+
+## What's new
+- `leadScoreReasons` explains every score; `openingHoursParsed` gives a per-day schedule.
 
 ## Use cases
 - Agencies prospecting for local clients by trade and city
@@ -17,17 +20,30 @@ This repo shows how to call the [Local Business Leads](https://apify.com/clearfe
    - JavaScript: `npm i apify-client && node run.mjs`
    - Python: `pip install apify-client && python run.py`
 
-## Files
-- `input.json`: a working example input
-- `run.mjs` / `run.py`: run the Actor and print the first results
-- `sample-output.json`: one trimmed example record (long fields shortened)
+## Output fields (first of many)
+`title`, `categoryName`, `categories`, `address`, `street`, `city`, `postalCode`, `state`, `countryCode`, `location`, `distanceMeters`, `phone`, `phones`, `phoneValidation`, `website`, `websiteStatus`, `emails`, `emailDetails`
+
+See `sample-output.json` for one trimmed record.
+
+## Ready-made example tasks
+- [Auto repair shop leads dallas](https://apify.com/clearfeedlabs/local-business-leads/examples/auto-repair-shop-leads-dallas)
+- [Beauty salon leads miami](https://apify.com/clearfeedlabs/local-business-leads/examples/beauty-salon-leads-miami)
+- [Dentist leads austin](https://apify.com/clearfeedlabs/local-business-leads/examples/dentist-leads-austin)
+- [Plumber hvac leads phoenix](https://apify.com/clearfeedlabs/local-business-leads/examples/plumber-hvac-leads-phoenix)
+- [Restaurant leads chicago](https://apify.com/clearfeedlabs/local-business-leads/examples/restaurant-leads-chicago)
+- [Seattle contractor leads license check](https://apify.com/clearfeedlabs/local-business-leads/examples/seattle-contractor-leads-license-check)
 
 ## Pricing
-Pay per result on Apify. See the current price list on the [Store page](https://apify.com/clearfeedlabs/local-business-leads).
+Pay per result: **$2.00 per 1,000 leads**, with no subscription. The [Store page](https://apify.com/clearfeedlabs/local-business-leads) always shows current prices and every optional add-on event.
+
+## FAQ
+**Is this data official?** Yes. It comes from the public source named above, and each record links back to it.
+**Do I need a login or proxy?** No. It uses documented public endpoints only.
+**Can I schedule it?** Yes. Use Apify Schedules, the API or integrations (Zapier, Make, webhooks, MCP-compatible AI agents).
 
 ## Links
 - Actor on the Apify Store: https://apify.com/clearfeedlabs/local-business-leads
-- Guide: https://clearfeedlabs.com/guides/local-business-leads/
+- Details & pricing: https://clearfeedlabs.com/actors/local-business-leads/
 - Clearfeed Labs: https://clearfeedlabs.com
 - Bugs or questions: open an issue on the Actor's Issues tab on Apify.
 

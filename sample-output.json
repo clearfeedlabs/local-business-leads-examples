@@ -1,48 +1,37 @@
 {
-  "title": "Martin Werner Stocker",
-  "categoryName": "dental_clinic",
+  "title": "Tiffany Sorensen - Salon Hush",
+  "categoryName": "hair_salon",
   "categories": [
-    "dental_clinic"
+    "hair_salon",
+    "personal_or_beauty_service"
   ],
-  "address": "1721 W 35th St, Austin, TX 78703-1320",
-  "street": "1721 W 35th St",
+  "address": "1715 W 35th St Ste 101, Austin, TX 78703",
+  "street": "1715 W 35th St Ste 101",
   "city": "Austin",
-  "postalCode": "78703-1320",
+  "postalCode": "78703",
   "state": "TX",
   "countryCode": "US",
   "location": {
-    "lat": 30.307905,
-    "lng": -97.752892
+    "lat": 30.307467,
+    "lng": -97.752487
   },
-  "distanceMeters": 684,
-  "phone": "+15124761922",
+  "distanceMeters": 654,
+  "phone": "+15129685074",
   "phones": [
-    "+15124761922"
+    "+15129685074"
   ],
   "phoneValidation": [
     {
-      "e164": "+15124761922",
+      "e164": "+15129685074",
       "valid": true,
       "reason": null
     }
   ],
-  "website": "https://martinstockerdds.com",
-  "emails": [
-    "contact@example.com"
-  ],
-  "emailDetails": [
-    {
-      "email": "contact@example.com",
-      "grade": "B",
-      "mx": "ok",
-      "onBusinessDomain": false,
-      "freemail": true,
-      "source": "overture"
-    }
-  ],
-  "facebooks": [
-    "https://www.facebook.com/134963613219025"
-  ],
+  "website": "http://www.tiffanysorensen.com",
+  "websiteStatus": "listed",
+  "emails": [],
+  "emailDetails": [],
+  "facebooks": [],
   "instagrams": [],
   "linkedIns": [],
   "twitters": [],
@@ -50,9 +39,70 @@
   "tiktoks": [],
   "otherSocials": [],
   "openingHours": null,
+  "openingHoursParsed": null,
   "openingHoursSource": null,
   "websiteRating": null,
   "services": [],
   "priceRange": null,
-  "schemaOrgTypes": []
+  "schemaOrgTypes": [],
+  "websiteCheck": null,
+  "businessLicense": null,
+  "lastSourceUpdate": "2026-10-15T18:00:21Z",
+  "daysSinceSourceUpdate": 19,
+  "likelyClosed": false,
+  "closedSignals": [],
+  "leadScore": 57,
+  "leadScoreReasons": [
+    "source confidence 92% (+37)",
+    "valid phone (+10)",
+    "source updated in last 6 months (+10)"
+  ],
+  "wheelchair": null,
+  "cuisine": null,
+  "brand": null,
+  "brandWikidata": null,
+  "permanentlyClosed": false,
+  "temporarilyClosed": false,
+  "confidence": 0.92,
+  "searchString": "hair salon",
+  "searchLocation": "Austin city, TX",
+  "overtureId": "8ed3a2d6-141a-4def-ad07-0ed9233d7a35",
+  "osmId": null,
+  "osmUrl": null,
+  "contactEnrichment": {
+    "status": "robots_unavailable",
+    "pagesRead": [],
+    "emailsFromWebsite": [],
+    "personalEmailsWithheld": 0
+  },
+  "sources": [
+    {
+      "dataset": "Foursquare",
+      "license": "Apache-2.0",
+      "recordId": "45ed7198adc54a4dbd748256",
+      "updated": "2025-05-01T00:00:00Z"
+    },
+    {
+      "dataset": "Overture",
+      "license": "CDLA-Permissive-2.0",
+      "recordId": null,
+      "updated": "2026-10-15T18:00:21Z"
+    },
+    {
+      "dataset": "Overture-signals",
+      "license": "CDLA-Permissive-2.0",
+      "recordId": "140b534b-6606-4c81-9aff-bd08503a7133",
+      "updated": "2026-10-13T21:05:00Z"
+    }
+  ],
+  "license": "Apache-2.0 / CDLA-Permissive-2.0",
+  "attribution": "Overture Maps Foundation, overturemaps.org (Places: CDLA-Permissive-2.0; per-record sources listed in \"sources\")",
+  "dataRelease": {
+    "overture": "2026-10-21.0",
+    "osm": null
+  },
+  "scrapedAt": "2026-11-03T20:37:43.956Z",
+  "billedEvents": [
+    "lead"
+  ]
 }
