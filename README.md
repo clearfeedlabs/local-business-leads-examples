@@ -1,4 +1,4 @@
-# Local Business Leads Finder: Emails & Phones, No Google: examples
+# Local Business Leads Scraper: Emails & Phones, No Google Maps: examples
 
 Local business leads from open data (Overture Maps, OpenStreetMap): validated phones, graded emails, socials, hours, city-license and open/closed checks. No Google scraping. The current product covers the **United States** only.
 
