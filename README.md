@@ -1,6 +1,6 @@
-# Local Business Leads Scraper: Emails & Phones, No Google Maps: examples
+# Local Business Leads Scraper: Verified, Scored, No Google Maps: examples
 
-Local business leads from open data (Overture Maps, OpenStreetMap): validated phones, graded emails, socials, hours, city-license and open/closed checks. No Google scraping. The current product covers the **United States** only.
+Verified, scored local business leads: city-license open/closed checks, MX-graded emails, validated phones and a 0-100 lead score. Built from open data (Overture Maps, OpenStreetMap), with socials and hours. No Google scraping. The current product covers the **United States** only.
 
 This repo shows how to call the [Local Business Leads](https://apify.com/clearfeedlabs/local-business-leads) Apify Actor from JavaScript or Python, and what the output looks like.
 
